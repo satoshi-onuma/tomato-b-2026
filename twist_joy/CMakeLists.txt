@@ -10,18 +10,37 @@ find_package(ament_cmake REQUIRED)
 find_package(rclcpp REQUIRED)
 find_package(sensor_msgs REQUIRED)
 find_package(geometry_msgs REQUIRED)
+
 add_executable(twist_joy_node src/twist_joy_node.cpp)
+add_executable(velocity_smoother src/velocity_smoother.cpp)
+
 
 ament_target_dependencies(twist_joy_node
   rclcpp
   sensor_msgs
   geometry_msgs
 )
+
+ament_target_dependencies(velocity_smoother
+  rclcpp
+  geometry_msgs
+)
+
 install(TARGETS
   twist_joy_node
-  DESTINATION
+  velocity_smoother
+  DESTINATION 
   lib/${PROJECT_NAME}
 )
+
+
+install(DIRECTORY
+  launch/
+  DESTINATION share/${PROJECT_NAME}
+)
+
+
+
 
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)

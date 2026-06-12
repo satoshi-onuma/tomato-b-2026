@@ -1,14 +1,17 @@
-# tomato2026 B-team
+tomato_b_team
 
-## Existing Projects
+//モータの駆動
+ros2 launch tomato_arm_ik joy_position.launch.py 
+
+//kobuki
+ros2 launch kobuki_node kobuki_node-launch.py 
+ros2 run joy joy_node
+ros2 run tomato_kobuki twist_joy
+ros2 run tomato_kobuki velocity_smoother
 
 
-## how to build the projects
+//camera
 
-```bash
-$ mkdir -p ~/colcon_ws/src
-$ cd ~/colcon_ws/src
-$ git clone 
-$ cd [this repository]
-$ colcon build
-```
+
+
+
