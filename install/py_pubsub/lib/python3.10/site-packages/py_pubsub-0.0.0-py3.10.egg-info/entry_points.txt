@@ -1,0 +1,3 @@
+[console_scripts]
+vla = py_pubsub.vla:main
+

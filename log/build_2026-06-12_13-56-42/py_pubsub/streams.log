@@ -1,0 +1,38 @@
+[0.259s] Invoking command in '/home/komodamuneo/tomato_ws/src/tomato-b-2026/py_pubsub': PYTHONPATH=/home/komodamuneo/tomato_ws/src/tomato-b-2026/build/py_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/komodamuneo/tomato_ws/src/tomato-b-2026/install/py_pubsub/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/py_pubsub build --build-base /home/komodamuneo/tomato_ws/src/tomato-b-2026/build/py_pubsub/build install --record /home/komodamuneo/tomato_ws/src/tomato-b-2026/build/py_pubsub/install.log --single-version-externally-managed install_data
+[0.361s] running egg_info
+[0.361s] creating ../build/py_pubsub/py_pubsub.egg-info
+[0.361s] writing ../build/py_pubsub/py_pubsub.egg-info/PKG-INFO
+[0.361s] writing dependency_links to ../build/py_pubsub/py_pubsub.egg-info/dependency_links.txt
+[0.361s] writing entry points to ../build/py_pubsub/py_pubsub.egg-info/entry_points.txt
+[0.361s] writing requirements to ../build/py_pubsub/py_pubsub.egg-info/requires.txt
+[0.361s] writing top-level names to ../build/py_pubsub/py_pubsub.egg-info/top_level.txt
+[0.361s] writing manifest file '../build/py_pubsub/py_pubsub.egg-info/SOURCES.txt'
+[0.362s] reading manifest file '../build/py_pubsub/py_pubsub.egg-info/SOURCES.txt'
+[0.362s] adding license file 'LICENSE'
+[0.362s] writing manifest file '../build/py_pubsub/py_pubsub.egg-info/SOURCES.txt'
+[0.362s] running build
+[0.362s] running build_py
+[0.362s] creating /home/komodamuneo/tomato_ws/src/tomato-b-2026/build/py_pubsub/build
+[0.362s] creating /home/komodamuneo/tomato_ws/src/tomato-b-2026/build/py_pubsub/build/lib
+[0.362s] creating /home/komodamuneo/tomato_ws/src/tomato-b-2026/build/py_pubsub/build/lib/py_pubsub
+[0.362s] copying py_pubsub/__init__.py -> /home/komodamuneo/tomato_ws/src/tomato-b-2026/build/py_pubsub/build/lib/py_pubsub
+[0.362s] copying py_pubsub/vla.py -> /home/komodamuneo/tomato_ws/src/tomato-b-2026/build/py_pubsub/build/lib/py_pubsub
+[0.363s] running install
+[0.363s] running install_lib
+[0.363s] creating /home/komodamuneo/tomato_ws/src/tomato-b-2026/install/py_pubsub/lib/python3.10/site-packages/py_pubsub
+[0.363s] copying /home/komodamuneo/tomato_ws/src/tomato-b-2026/build/py_pubsub/build/lib/py_pubsub/__init__.py -> /home/komodamuneo/tomato_ws/src/tomato-b-2026/install/py_pubsub/lib/python3.10/site-packages/py_pubsub
+[0.363s] copying /home/komodamuneo/tomato_ws/src/tomato-b-2026/build/py_pubsub/build/lib/py_pubsub/vla.py -> /home/komodamuneo/tomato_ws/src/tomato-b-2026/install/py_pubsub/lib/python3.10/site-packages/py_pubsub
+[0.363s] byte-compiling /home/komodamuneo/tomato_ws/src/tomato-b-2026/install/py_pubsub/lib/python3.10/site-packages/py_pubsub/__init__.py to __init__.cpython-310.pyc
+[0.363s] byte-compiling /home/komodamuneo/tomato_ws/src/tomato-b-2026/install/py_pubsub/lib/python3.10/site-packages/py_pubsub/vla.py to vla.cpython-310.pyc
+[0.363s] running install_data
+[0.363s] creating /home/komodamuneo/tomato_ws/src/tomato-b-2026/install/py_pubsub/share/ament_index
+[0.364s] creating /home/komodamuneo/tomato_ws/src/tomato-b-2026/install/py_pubsub/share/ament_index/resource_index
+[0.364s] creating /home/komodamuneo/tomato_ws/src/tomato-b-2026/install/py_pubsub/share/ament_index/resource_index/packages
+[0.364s] copying resource/py_pubsub -> /home/komodamuneo/tomato_ws/src/tomato-b-2026/install/py_pubsub/share/ament_index/resource_index/packages
+[0.364s] copying package.xml -> /home/komodamuneo/tomato_ws/src/tomato-b-2026/install/py_pubsub/share/py_pubsub
+[0.364s] running install_egg_info
+[0.365s] Copying ../build/py_pubsub/py_pubsub.egg-info to /home/komodamuneo/tomato_ws/src/tomato-b-2026/install/py_pubsub/lib/python3.10/site-packages/py_pubsub-0.0.0-py3.10.egg-info
+[0.365s] running install_scripts
+[0.374s] Installing vla script to /home/komodamuneo/tomato_ws/src/tomato-b-2026/install/py_pubsub/lib/py_pubsub
+[0.374s] writing list of installed files to '/home/komodamuneo/tomato_ws/src/tomato-b-2026/build/py_pubsub/install.log'
+[0.384s] Invoked command in '/home/komodamuneo/tomato_ws/src/tomato-b-2026/py_pubsub' returned '0': PYTHONPATH=/home/komodamuneo/tomato_ws/src/tomato-b-2026/build/py_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/komodamuneo/tomato_ws/src/tomato-b-2026/install/py_pubsub/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/py_pubsub build --build-base /home/komodamuneo/tomato_ws/src/tomato-b-2026/build/py_pubsub/build install --record /home/komodamuneo/tomato_ws/src/tomato-b-2026/build/py_pubsub/install.log --single-version-externally-managed install_data
