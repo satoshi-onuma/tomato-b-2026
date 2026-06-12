@@ -1,4 +1,0 @@
-source;share/tomato_pubsub/local_setup.bash
-source;share/tomato_pubsub/local_setup.dsv
-source;share/tomato_pubsub/local_setup.sh
-source;share/tomato_pubsub/local_setup.zsh

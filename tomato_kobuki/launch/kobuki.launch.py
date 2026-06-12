@@ -3,14 +3,14 @@ from launch_ros.actions import Node
 
 def generate_launch_description():
     pub = Node(
-        package = 'tomato_kobuki'
-        excutable = 'twist_joy'
+        package = 'tomato_kobuki',
+        executable = 'twist_joy',
         name ='twist_joy'
     )
 
     sub = Node(
-        package = 'tomato_kobuki'
-        excutable = 'velocity_smoother'
+        package = 'tomato_kobuki',
+        executable = 'velocity_smoother',
         name = 'velocity_smoother'
     )
 

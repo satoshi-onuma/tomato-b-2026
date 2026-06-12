@@ -43,7 +43,7 @@ private:
   }
   
   void timer_callback(){
-    control_speed_x = -right_y;
+    control_speed_x = right_y;
     control_turn_speed = right_x;
 
     auto message = geometry_msgs::msg::Twist();
